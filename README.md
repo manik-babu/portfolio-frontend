@@ -13,11 +13,5 @@ My First Portfolio Website this is a demo portfolio
 - Shadcn/UI
 - GSAP
 
-### Backend
-- Node JS
-- Express JS
-- PostgreSQL
-- Prisma
-
 ## Live Portfolio
 [https://manikbabu.vercel.app](https://manikbabu.vercel.app)
