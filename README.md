@@ -1,5 +1,5 @@
 # My Portfolio
-My First Portfolio Website this is a demo
+My First Portfolio Website this is a demo portfolio
 
 ## Tech Stack 
 
