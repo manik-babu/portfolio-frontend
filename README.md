@@ -11,7 +11,7 @@ My First Portfolio Website
 - Next JS
 - Tailwind CSS
 - Shadcn/UI
-- GSAP (ScrollTrigger, Locomotive Scroll)
+- GSAP
 
 ### Backend
 - Node JS
